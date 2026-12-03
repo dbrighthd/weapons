@@ -1,5 +1,6 @@
 (?!(green|purple|rainbow).)*flaming(?!(.ruby.|.amethyst.|.emerald.|.obsidian.|.rainbow.|.glass.|.sapphire.)).*sword.*
 (?!(green|purple).)*rainbow.*flaming(?!(.ruby.|.amethyst.|.emerald.|.obsidian.|.rainbow.|.glass.|.sapphire.)).*sword.*
+(ruby|amethyst|emerald|obsidian|rainbow|glass|sapphire).*rapier
 (ruby|amethyst|emerald|obsidian|rainbow|glass|sapphire).*truthseeker
 (ruby|amethyst|emerald|obsidian|rainbow|glass|sapphire).*scythe
 (ruby|amethyst|emerald|obsidian|rainbow|glass|sapphire).*scimitar

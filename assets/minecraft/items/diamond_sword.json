@@ -5,6 +5,48 @@
       "component": "minecraft:custom_name",
       "cases": [
         {
+          "when":["Sapphire Rapier", "iregex:.*sapphire.*rapier.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/rapiers/sapphire_rapier"
+          }
+        },
+        {
+          "when":["Obsidian Rapier", "iregex:.*obsidian.*rapier.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/rapiers/obsidian_rapier"
+          }
+        },
+        {
+          "when":["Ruby Rapier", "iregex:.*ruby.*rapier.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/rapiers/ruby_rapier"
+          }
+        },
+        {
+          "when":["Emerald Rapier", "iregex:.*emerald.*rapier.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/rapiers/emerald_rapier"
+          }
+        },
+        {
+          "when":["Amethyst Rapier", "iregex:.*amethyst.*rapier.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/rapiers/amethyst_rapier"
+          }
+        },
+        {
+          "when":["Diamond Rapier", "iregex:.*rapier.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/rapiers/diamond_rapier"
+          }
+        },
+        {
           "when":["Sapphire Truthseeker", "iregex:.*sapphire.*truthseeker.*"],
           "model": {
             "type":"minecraft:model",

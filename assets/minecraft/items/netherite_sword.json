@@ -5,6 +5,69 @@
     "component": "minecraft:custom_name",
     "cases": [
         {
+          "when":["Sapphire Rapier", "iregex:.*sapphire.*rapier.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/rapiers/netherite/sapphire_rapier"
+          }
+        },
+        {
+          "when":["Glass Rapier", "iregex:.*glass.*rapier.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/rapiers/netherite/glass_rapier"
+          }
+        },
+        {
+          "when":["Rainbow Rapier", "iregex:.*rainbow.*rapier.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/rapiers/rainbow_rapier"
+          }
+        },
+        {
+          "when":["Obsidian Rapier", "iregex:.*obsidian.*rapier.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/rapiers/netherite/obsidian_rapier"
+          }
+        },
+        {
+          "when":["Ruby Rapier", "iregex:.*ruby.*rapier.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/rapiers/netherite/ruby_rapier"
+          }
+        },
+        {
+          "when":["Emerald Rapier", "iregex:.*emerald.*rapier.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/rapiers/netherite/emerald_rapier"
+          }
+        },
+        {
+          "when":["Amethyst Rapier", "iregex:.*amethyst.*rapier.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/rapiers/netherite/amethyst_rapier"
+          }
+        },
+        {
+          "when":["Netherite Rapier", "iregex:.*rapier.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/rapiers/netherite_rapier"
+          }
+        },
+        {
+          "when":["The Thousand Cuts", "iregex:.*thousand.*cuts.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/the_thousand_cuts"
+          }
+        },
+        {
           "when":["Lunar Sickle", "iregex:.*lunar.*sickle.*"],
           "model": {
             "type":"minecraft:model",

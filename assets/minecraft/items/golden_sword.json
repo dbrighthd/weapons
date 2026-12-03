@@ -5,6 +5,20 @@
       "component": "minecraft:custom_name",
       "cases": [
         {
+          "when":["Glass Rapier", "iregex:.*glass.*rapier.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/rapiers/glass_rapier"
+          }
+        },
+        {
+          "when":["Golden Rapier", "iregex:.*rapier.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/rapiers/golden_rapier"
+          }
+        },
+        {
           "when":["Glass Truthseeker", "iregex:.*glass.*truthseeker.*"],
           "model": {
             "type":"minecraft:model",

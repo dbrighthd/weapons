@@ -1,0 +1,9 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"parent": "item/.weapons/rapiers/rapier",
+	"textures": {
+		"0": "item/.weapons/rapiers/copper_rapier",
+		"particle": "item/.weapons/rapiers/copper_rapier"
+	}
+}

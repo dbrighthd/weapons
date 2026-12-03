@@ -5,6 +5,13 @@
       "component": "minecraft:custom_name",
       "cases": [
         {
+          "when":["Copper Rapier", "iregex:.*rapier.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/rapiers/copper_rapier"
+          }
+        },
+        {
           "when":["Copper Truthseeker", "iregex:.*truthseeker.*"],
           "model": {
             "type":"minecraft:model",
