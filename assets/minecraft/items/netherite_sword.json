@@ -5,6 +5,104 @@
     "component": "minecraft:custom_name",
     "cases": [
         {
+          "when":["Chill Gale Knife", "iregex:.*chill.*gale.*knife.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/chill_gale_knife"
+          }
+        },
+        {
+          "when":["Resolute Tempest Knife", "iregex:.*resolute.*tempest.*knife.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/resolute_tempest_knife"
+          }
+        },
+        {
+          "when":["Tempest Knife", "iregex:.*tempest.*knife.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/tempest_knife"
+          }
+        },
+        {
+          "when":["Sponge Striker", "iregex:.*sponge.*striker.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/sponge_striker"
+          }
+        },
+        {
+          "when":["Coral Blade", "iregex:.*coral.*blade.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/coral_blade"
+          }
+        },
+        {
+          "when":["The Burning Blade", "iregex:.*the.*burning.*blade.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/the_burning_blade"
+          }
+        },
+        {
+          "when":["Dungeons 2 Cutscene Sword", "iregex:.*dungeons.*(2|two|II).*cutscene.*sword.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/dungeons_2_cutscene_sword"
+          }
+        },
+        {
+          "when":["Dungeons 2 Sword", "iregex:.*dungeons.*(2|two|II).*sword.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/dungeons_2_sword"
+          }
+        },
+        {
+          "when":["Hawkbrand", "iregex:.*hawkbrand.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/hawkbrand"
+          }
+        },
+        {
+          "when":["Dungeons Diamond Sword", "iregex:.*dungeons.*diamond.*sword.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/dungeons_diamond_sword"
+          }
+        },
+        {
+          "when":["Dungeons Sword", "iregex:.*dungeons.*sword.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/sword"
+          }
+        },
+        {
+          "when":["Dungeons Truthseeker", "iregex:.*dungeons.*truthseeker.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/truthseeker"
+          }
+        },
+        {
+          "when":["Eternal Knife", "iregex:.*eternal.*knife.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/eternal_knife"
+          }
+        },
+        {
+          "when":["Dungeons Soul Knife", "iregex:.*dungeons.*soul.*knife.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/soul_knife"
+          }
+        },
+        {
           "when":["Dungeons Katana", "iregex:.*dungeons.*katana.*"],
           "model": {
             "type":"minecraft:model",
@@ -37,6 +135,13 @@
           "model": {
             "type":"minecraft:model",
             "model":"minecraft:item/.weapons/dungeons_misc/broadsword"
+          }
+        },
+        {
+          "when":["Dungeons 2 Claymore", "iregex:.*dungeons.*(2|two|II).*claymore.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/dungeons_2_claymore"
           }
         },
         {
@@ -135,6 +240,13 @@
           "model": {
             "type":"minecraft:model",
             "model":"minecraft:item/.weapons/dungeons_misc/the_thousand_cuts"
+          }
+        },
+        {
+          "when":["Dungeons 2 Rapier", "iregex:.*dungeons.*(2|two|II).*rapier.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/dungeons_2_rapier"
           }
         },
         {

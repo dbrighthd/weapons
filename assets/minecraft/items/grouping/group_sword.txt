@@ -31,3 +31,7 @@
 .*darksaber.*
 .*wolverine.*
 (.*splendor is justice.*)|(.*justice is splendor.*)
+
+(backstabber)|(swift striker)|(broken sawblade)|(mechanized sawblade)|(dungeons claymore)|(dungeons broadsword)|(heartstealer)|(coral blade)|(sponge striker)|(dungeons cutlass)|(dungeons dancer's sword)|(nameless blade)|(dungeons obsidian claymore)|(the starless night)|(dungeons soul knife)|(eternal knife)|(dungeons truthseeker)|(dungeons sword)|(dungeons diamond sword)|(hawkbrand)|(tempest knife)|(chill gale knife)|(resolute tempest knife)|(soul scythe)|(frost scythe)|(jailor's scythe)|(dungeons katana)|(dark katana)|(master's katana)|(dungeons rapier)|(bee stinger)|(freezing foil)|(sinister sword)|(frost slayer)|(skull scythe)
+
+(dungeons 2 claymore)|(slaymore)|(cookiecutter)|(lullaby blade)|(greatsword)|(the darkshard)|(longsword)|(frostbiter)|(dungeons 2 rapier)|(the thousand cuts)|(riftslasher)|(pride of the plains)|(dungeons 2 sabre)|(Rascal's Razor)|(Dungeons 2 Scythe)|(soul reaper)|(dungeons 2 sword)|((dungeons 2 cutscene sword))|(the burning blade)|(tidal sickle)|(lunar sickle)|(twilight dagger)|(sculker's Bane)|(needle knife)|(leech needle)

@@ -3,7 +3,7 @@
 	"credit": "Made with Blockbench",
 	"parent": "minecraft:item/handheld",
 	"textures": {
-		"2": "item/.weapons/dungeons_misc/rapier"
+		"2": "item/.weapons/dungeons_misc/dungeons_2_rapier"
 	},
 	"elements": [
 		{

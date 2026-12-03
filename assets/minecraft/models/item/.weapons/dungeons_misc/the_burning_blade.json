@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "item/.weapons/dungeons_misc/the_burning_blade"
+  }
+}
