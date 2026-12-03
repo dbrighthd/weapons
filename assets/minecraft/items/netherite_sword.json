@@ -5,6 +5,76 @@
     "component": "minecraft:custom_name",
     "cases": [
         {
+          "when":["Dungeons Katana", "iregex:.*dungeons.*katana.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/katana"
+          }
+        },
+        {
+          "when":["Dungeons Dancer's Sword", "iregex:.*dungeons.*dancer.*s.*sword.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/dancers_sword"
+          }
+        },
+        {
+          "when":["Dungeons Cutlass", "iregex:.*dungeons.*cutlass.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/cutlass"
+          }
+        },
+        {
+          "when":["Heartstealer", "iregex:.*heartstealer.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/heartstealer"
+          }
+        },
+        {
+          "when":["Dungeons Broadsword", "iregex:.*dungeons.*broadsword.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/broadsword"
+          }
+        },
+        {
+          "when":["Dungeons Claymore", "iregex:.*dungeons.*claymore.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/claymore"
+          }
+        },
+        {
+          "when":["Swift Striker", "iregex:.*swift.*striker.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/swift_striker"
+          }
+        },
+        {
+          "when":["Backstabber", "iregex:.*backstabber.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/backstabber"
+          }
+        },
+        {
+          "when":["Leech Needle", "iregex:.*leech.*needle.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/leech_needle"
+          }
+        },
+        {
+          "when":["Needle Knife", "iregex:.*needle.*knife.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/needle_knife"
+          }
+        },
+        {
           "when":["Sapphire Rapier", "iregex:.*sapphire.*rapier.*"],
           "model": {
             "type":"minecraft:model",
