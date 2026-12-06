@@ -5,6 +5,48 @@
     "component": "minecraft:custom_name",
     "cases": [
         {
+          "when":["netherite Sabre", "iregex:.*sabre.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/sabres/netherite_sabre"
+          }
+        },
+        {
+          "when":["Dungeons 2 Longsword", "iregex:.*dungeons.*(2|two|II).*longsword.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/longsword"
+          }
+        },
+        {
+          "when":["Dungeons 2 sabre", "iregex:.*dungeons.*(2|two|II).*sabre.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/sabre"
+          }
+        },
+        {
+          "when":["Freezing Foil", "iregex:.*freezing.*foil.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/freezing_foil"
+          }
+        },
+        {
+          "when":["Bee Stinger", "iregex:.*bee.*stinger.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/bee_stinger"
+          }
+        },
+        {
+          "when":["Dungeons Rapier", "iregex:.*dungeons.*rapier.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/rapier"
+          }
+        },
+        {
           "when":["Chill Gale Knife", "iregex:.*chill.*gale.*knife.*"],
           "model": {
             "type":"minecraft:model",

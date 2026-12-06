@@ -1,0 +1,8 @@
+{
+	"parent":"minecraft:item/.weapons/sabres/sabre",
+	"ambientocclusion": false,
+	"texture_size": [32, 32],
+	"textures": {
+		"layer0": "minecraft:item/.weapons/sabres/copper_sabre"
+	}
+}

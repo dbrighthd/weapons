@@ -5,6 +5,13 @@
       "component": "minecraft:custom_name",
       "cases": [
         {
+          "when":["wooden Sabre", "iregex:.*sabre.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/sabres/wooden_sabre"
+          }
+        },
+        {
           "when":["Wooden Rapier", "iregex:.*rapier.*"],
           "model": {
             "type":"minecraft:model",
