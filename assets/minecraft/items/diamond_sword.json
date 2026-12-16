@@ -5,7 +5,42 @@
       "component": "minecraft:custom_name",
       "cases": [
         {
-          "when":["diamond Sabre", "iregex:.*sabre.*"],
+          "when":["Sapphire Sabre", "iregex:.*sapphire.*sabre.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/sabres/sapphire_sabre"
+          }
+        },
+        {
+          "when":["Obsidian Sabre", "iregex:.*obsidian.*sabre.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/sabres/obsidian_sabre"
+          }
+        },
+        {
+          "when":["Ruby Sabre", "iregex:.*ruby.*sabre.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/sabres/ruby_sabre"
+          }
+        },
+        {
+          "when":["Emerald Sabre", "iregex:.*emerald.*sabre.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/sabres/emerald_sabre"
+          }
+        },
+        {
+          "when":["Amethyst Sabre", "iregex:.*amethyst.*sabre.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/sabres/amethyst_sabre"
+          }
+        },
+        {
+          "when":["Diamond Sabre", "iregex:.*sabre.*"],
           "model": {
             "type":"minecraft:model",
             "model":"minecraft:item/.weapons/sabres/diamond_sabre"

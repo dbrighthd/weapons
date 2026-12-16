@@ -5,13 +5,6 @@
     "component": "minecraft:custom_name",
     "cases": [
         {
-          "when":["netherite Sabre", "iregex:.*sabre.*"],
-          "model": {
-            "type":"minecraft:model",
-            "model":"minecraft:item/.weapons/sabres/netherite_sabre"
-          }
-        },
-        {
           "when":["Dungeons 2 Longsword", "iregex:.*dungeons.*(2|two|II).*longsword.*"],
           "model": {
             "type":"minecraft:model",
@@ -19,10 +12,66 @@
           }
         },
         {
-          "when":["Dungeons 2 sabre", "iregex:.*dungeons.*(2|two|II).*sabre.*"],
+          "when":["Dungeons 2 Sabre", "iregex:.*dungeons.*(2|two|II).*sabre.*"],
           "model": {
             "type":"minecraft:model",
             "model":"minecraft:item/.weapons/dungeons_misc/sabre"
+          }
+        },
+        {
+          "when":["Sapphire Sabre", "iregex:.*sapphire.*sabre.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/sabres/netherite/sapphire_sabre"
+          }
+        },
+        {
+          "when":["Glass Sabre", "iregex:.*glass.*sabre.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/sabres/netherite/glass_sabre"
+          }
+        },
+        {
+          "when":["Rainbow Sabre", "iregex:.*rainbow.*sabre.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/sabres/rainbow_sabre"
+          }
+        },
+        {
+          "when":["Obsidian Sabre", "iregex:.*obsidian.*sabre.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/sabres/netherite/obsidian_sabre"
+          }
+        },
+        {
+          "when":["Ruby Sabre", "iregex:.*ruby.*sabre.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/sabres/netherite/ruby_sabre"
+          }
+        },
+        {
+          "when":["Emerald Sabre", "iregex:.*emerald.*sabre.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/sabres/netherite/emerald_sabre"
+          }
+        },
+        {
+          "when":["Amethyst Sabre", "iregex:.*amethyst.*sabre.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/sabres/netherite/amethyst_sabre"
+          }
+        },
+        {
+          "when":["Netherite Sabre", "iregex:.*sabre.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/sabres/netherite_sabre"
           }
         },
         {
@@ -299,6 +348,13 @@
           }
         },
         {
+          "when":["Tidal Sickle", "iregex:.*tidal.*sickle.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/tidal_sickle"
+          }
+        },
+        {
           "when":["Rascal's Razor", "iregex:.*rascal.*razor.*"],
           "model": {
             "type":"minecraft:model",
@@ -324,6 +380,13 @@
           "model": {
             "type":"minecraft:model",
             "model":"minecraft:item/.weapons/dungeons_misc/darkshard"
+          }
+        },
+        {
+          "when":["Cookiecutter", "iregex:.*cookiecutter.*"],
+          "model": {
+            "type":"minecraft:model",
+            "model":"minecraft:item/.weapons/dungeons_misc/cookiecutter"
           }
         },
         {
@@ -485,6 +548,13 @@
           "model": {
             "type":"minecraft:model",
             "model":"minecraft:item/.weapons/truthseekers/truthseekern"
+          }
+        },
+        {
+          "when": ["Dungeons 2 Scythe", "iregex:.*dungeons.*(2|two|II).*scythe.*"],
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/.weapons/scythes/sword/_misc_scythes/dungeons_2_scythe"
           }
         },
         {

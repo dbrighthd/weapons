@@ -5,7 +5,7 @@
       "component": "minecraft:custom_name",
       "cases": [
         {
-          "when":["stone Sabre", "iregex:.*sabre.*"],
+          "when":["Stone Sabre", "iregex:.*sabre.*"],
           "model": {
             "type":"minecraft:model",
             "model":"minecraft:item/.weapons/sabres/stone_sabre"
